@@ -5,6 +5,7 @@ import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import MotionRoot from "@/components/motion/MotionRoot";
 import ScrollProgressBar from "@/components/chrome/ScrollProgressBar";
+import SiteBanner from "@/components/chrome/SiteBanner";
 import { siteUrl } from "@/lib/metadata";
 
 const geistSans = Geist({
@@ -65,6 +66,7 @@ export default function RootLayout({
         <Header />
         <div id="main" className="pt-[68px]">{children}</div>
         <Footer />
+        <SiteBanner />
         <MotionRoot />
       </body>
     </html>
